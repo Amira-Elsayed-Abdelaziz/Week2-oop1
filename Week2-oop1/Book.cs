@@ -16,5 +16,10 @@ namespace Week2_oop1
             return $"Id:{BookId}, Title:{Title}, Genre:{Genre}, Price:{Price}, CopiesInStock:{CopiesInStock}";
 
         }
+        public override bool Equals(object? obj)
+        {
+            Book b = obj as Book;
+            return BookId == b.BookId && Title == b.Title && Genre == b.Genre && Price==b.Price && CopiesInStock==b.CopiesInStock;
+        }
     }
 }
