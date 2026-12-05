@@ -189,6 +189,18 @@ namespace Week2_oop1
 
             #endregion
 
+            #region Part 7: Quantifiers & Zip
+
+            #region 20. Is there any book with price 0? Are all books priced above 0?
+
+            //var priceZero = BookList.Where(b => b.Price == 0m).Count()==0? "No,there is no book with price 0" : "yes there are books with price 0";
+            //Console.WriteLine(priceZero);
+
+            #endregion
+        
+
+            #endregion
+
         }
     }
 
